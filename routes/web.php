@@ -2,8 +2,17 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\TaskController;
-use App\Http\Http\Controllers\ProfileController;
+use App\Http\Controllers\ProfileController;
 
+// Welcome page
+Route::get('/', function () {
+    if (auth()->check()) {
+        return redirect('/dashboard');
+    }
+    return view('welcome');
+})->name('home');
+
+// Dashboard (task app)
 Route::get('/dashboard', [TaskController::class, 'index'])
     ->middleware(['auth'])
     ->name('dashboard');

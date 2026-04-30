@@ -6,7 +6,7 @@
 </head>
 
 
-<body class="bg-gradient-to-br from-gray-100 to-gray-200 min-h-screen flex items-center justify-center">
+<body class="bg-gradient-to-br from-gray-100 to-gray-200 min-h-screen flex items-start justify-center">
 
 <div class="w-full max-w-xl mx-auto mt-32 bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
 
@@ -18,9 +18,9 @@
     <form method="POST" action="/tasks" class="flex gap-3 mb-6">
         @csrf
         <input type="text" name="title"
-            class="border border-gray-300 p-3 flex-1 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-400 transition"
+            class="border border-gray-300 p-3 flex-1 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-400 transition"
             placeholder="New Task" required>
-        <button class="bg-blue-600 hover:bg-blue-700 transition text-white px-5 rounded-xl shadow-md">
+        <button class="bg-purple-400 hover:bg-purple-500 transition text-white px-5 rounded-xl shadow-md">
             Add
         </button>
     </form>
